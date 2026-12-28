@@ -2,22 +2,38 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-    <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png" />
-    <link rel="icon" type="image/png" sizes="512x512" href="/android-chrome-512x512.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <!-- Preconnect to external origins -->
+    <meta name="theme-color" content="#141416" />
+    <link rel="icon" type="image/svg+xml" href="/brenzil-mark.svg" />
+    <link rel="preload" as="image" href="/brenzil-logo.png" fetchpriority="high" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="preconnect" href="https://www.googletagmanager.com" />
     <link rel="preconnect" href="https://www.google-analytics.com" />
 
-    <!-- Preload LCP image — first hero banner -->
-    <link rel="preload" as="image" href="/banners/banner-1.webp" fetchpriority="high" />
+    <title>BRENZIL — A Different Current</title>
+    <meta name="description" content="A new point of view on electrical engineering, industrial thinking and the systems that move the world." />
+    <meta name="author" content="BRENZIL" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://gk2switchgear.com/" />
 
-    <!-- Google Analytics — deferred to avoid blocking main thread -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="BRENZIL" />
+    <meta property="og:title" content="BRENZIL — A Different Current" />
+    <meta property="og:description" content="A new point of view on electrical engineering, industrial thinking and the systems that move the world." />
+    <meta property="og:url" content="https://gk2switchgear.com/" />
+    <meta property="og:image" content="https://gk2switchgear.com/og-image-brenzil.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="en_IN" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="BRENZIL — A Different Current" />
+    <meta name="twitter:description" content="A new point of view on electrical engineering and industrial thinking." />
+    <meta name="twitter:image" content="https://gk2switchgear.com/og-image-brenzil.png" />
+
+    <!-- Existing analytics and Search Console ownership retained during the rebrand. -->
     <script>
       window.addEventListener('load', function() {
         var s = document.createElement('script');
@@ -30,84 +46,17 @@
         gtag('config', 'G-RJCYCEF8BX', { 'transport_type': 'beacon' });
       });
     </script>
-
-    <!-- Google Search Console Verification -->
     <meta name="google-site-verification" content="eOdUTlw687TaU3aWUF4AdIi3NtylZy2lqD66cHVpCaE" />
 
-    <!-- Primary SEO -->
-    <title>GK2 Switchgear | MCB, Busbar, Fuse & Electrical Switchgear Manufacturer India</title>
-    <meta name="description" content="GK2 Switchgear — IS/IEC certified electrical switchgear manufacturer in Gujarat, India. Manufacturer of MCBs, copper busbars, HRC fuses, switch disconnector fuses, onload & offload changeover switches, onload isolators. 10KA MCBs, 80KA HRC fuses. Made in India. Trusted by 50+ industry partners." />
-    <meta name="keywords" content="MCB manufacturer India, miniature circuit breaker manufacturer Gujarat, busbar manufacturer India, copper busbar supplier Gujarat, HRC fuse manufacturer, switch disconnector fuse, changeover switch manufacturer India, onload changeover switch, offload changeover switch, onload isolator, load break switch, reverse forward switch, electrical switchgear manufacturer India, LT switchgear manufacturer Gujarat, switchgear supplier Surat, MCB 10KA IEC certified, circuit breaker manufacturer India, distribution board components, electrical panel manufacturer Gujarat, IS IEC certified switchgear, made in India switchgear, GK2 switchgear, switchgear manufacturer Umbhel, electrical switchgear supplier India, MCB busbar manufacturer, low voltage switchgear India, industrial switchgear Gujarat, residential MCB India, commercial switchgear supplier" />
-    <meta name="author" content="GK2 Switchgear" />
-    <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://gk2switchgear.com/" />
-
-    <!-- Open Graph -->
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="GK2 Switchgear" />
-    <meta property="og:title" content="GK2 Switchgear | Electrical Switchgear Manufacturer India" />
-    <meta property="og:description" content="IS/IEC certified manufacturer of MCBs, copper busbars, HRC fuses, changeover switches & more. Made in India, Gujarat. 10+ years experience. 50+ industry partners." />
-    <meta property="og:url" content="https://gk2switchgear.com/" />
-    <meta property="og:image" content="https://gk2switchgear.com/og-image.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:locale" content="en_IN" />
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="GK2 Switchgear | Electrical Switchgear Manufacturer India" />
-    <meta name="twitter:description" content="IS/IEC certified manufacturer of MCBs, copper busbars, HRC fuses, changeover switches & more. Made in India, Gujarat. 10+ years experience." />
-    <meta name="twitter:image" content="https://gk2switchgear.com/og-image.png" />
-
-    <!-- Geo -->
-    <meta name="geo.region" content="IN-GJ" />
-    <meta name="geo.placename" content="Umbhel, Gujarat, India" />
-
-    <!-- LocalBusiness Structured Data -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "GK2 Switchgear",
-      "description": "Manufacturer of MCBs, busbars, HRC fuses, switch disconnector fuses, changeover switches and electrical switchgear. IS/IEC certified products.",
-      "url": "https://gk2switchgear.com",
-      "telephone": "+918460645021",
-      "email": "gk2switchgear@gmail.com",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Plot 1,2,3 Om Textile Park, 13, Kamrej Kadodara Road",
-        "addressLocality": "Umbhel",
-        "addressRegion": "Gujarat",
-        "postalCode": "394325",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 21.18292,
-        "longitude": 72.99637
-      },
-      "openingHoursSpecification": [
-        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "18:00" },
-        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "18:00" }
-      ],
-      "sameAs": ["https://wa.me/918460645021"]
-    }
-    </script>
-
-    <!-- Organization Structured Data -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Organization",
-      "name": "GK2 Switchgear",
-      "alternateName": "GK2",
+      "name": "BRENZIL",
       "url": "https://gk2switchgear.com",
-      "logo": "https://gk2switchgear.com/logo.webp",
-      "description": "Leading manufacturer of IS/IEC certified electrical switchgear products including MCBs, busbars, HRC fuses, switch disconnector fuses, and changeover switches. Made in India, Gujarat.",
-      "foundingDate": "2014",
-      "foundingLocation": "Umbhel, Gujarat, India",
-      "telephone": "+918460645021",
+      "logo": "https://gk2switchgear.com/brenzil-logo.png",
       "email": "gk2switchgear@gmail.com",
+      "telephone": "+918460645021",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Plot 1,2,3 Om Textile Park, 13, Kamrej Kadodara Road",
@@ -115,21 +64,7 @@
         "addressRegion": "Gujarat",
         "postalCode": "394325",
         "addressCountry": "IN"
-      },
-      "areaServed": {
-        "@type": "Country",
-        "name": "India"
-      },
-      "knowsAbout": [
-        "Miniature Circuit Breakers",
-        "Electrical Switchgear",
-        "Busbars",
-        "HRC Fuses",
-        "Switch Disconnector Fuses",
-        "Changeover Switches",
-        "Onload Isolators"
-      ],
-      "sameAs": ["https://wa.me/918460645021"]
+      }
     }
     </script>
 
